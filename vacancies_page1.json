@@ -1,0 +1,57 @@
+[
+  {
+    "id": "125979327",
+    "name": "Junior Python разработчик",
+    "url": "https://hh.ru/vacancy/125979327",
+    "employer": "РТК-ЦОД",
+    "area": "Москва",
+    "salary": null,
+    "published_at": "2025-09-30T17:28:27+0300"
+  },
+  {
+    "id": "126122414",
+    "name": "Python Developer / Backend (Junior)",
+    "url": "https://hh.ru/vacancy/126122414",
+    "employer": "VICTORY group",
+    "area": "Екатеринбург",
+    "salary": {
+      "from": 50000,
+      "to": 60000,
+      "currency": "RUR",
+      "gross": false
+    },
+    "published_at": "2025-10-03T16:29:34+0300"
+  },
+  {
+    "id": "125727899",
+    "name": "Python-разработчик",
+    "url": "https://hh.ru/vacancy/125727899",
+    "employer": "GSL Law & Consulting",
+    "area": "Москва",
+    "salary": {
+      "from": 180000,
+      "to": null,
+      "currency": "RUR",
+      "gross": false
+    },
+    "published_at": "2025-09-30T17:59:59+0300"
+  },
+  {
+    "id": "126007152",
+    "name": "Младший разработчик-исследователь / Junior R&D Engineer",
+    "url": "https://hh.ru/vacancy/126007152",
+    "employer": "ОптималФлоу Групп",
+    "area": "Москва",
+    "salary": null,
+    "published_at": "2025-10-01T12:03:32+0300"
+  },
+  {
+    "id": "126031777",
+    "name": "Junior Python-разработчик",
+    "url": "https://hh.ru/vacancy/126031777",
+    "employer": "Evercode Lab",
+    "area": "Санкт-Петербург",
+    "salary": null,
+    "published_at": "2025-10-01T19:50:20+0300"
+  }
+]
